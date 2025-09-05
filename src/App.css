@@ -6,3 +6,8 @@ body {
 h1 {
   color: #2c3e50;
 }
+
+.title {
+  color: #2c3e50; /* mismo color para ambos */
+}
+
