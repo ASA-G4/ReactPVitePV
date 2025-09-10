@@ -1,13 +1,43 @@
 body {
+  background-color: black; /* fondo negro */
+  color: white;            /* texto blanco por defecto */
   font-family: Arial, sans-serif;
-  background-color: #f7f7f7;
-}
-
-h1 {
-  color: #2c3e50;
+  margin: 0;
+  padding: 0;
+  text-align: center;
 }
 
 .title {
   color: #2c3e50; /* mismo color para ambos */
 }
 
+button {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ddd;
+}
+.title-with-image {
+  color: #ffffff;
+  font-weight: bold;
+  display: flex;          /* coloca la imagen y el texto en una fila */
+  align-items: center;    /* centra verticalmente */
+  justify-content: center;/* centra todo horizontalmente */
+  gap: 1px;              /* espacio entre imagen y texto */
+  margin-left: 10cm;      /* margen lateral */
+  margin-right: 10cm;
+}
+
+.logo {
+  width: 150px;   /* ajusta el tamaño de la imagen */
+  height: auto;
+  border-radius: 4px; /* opcional: esquinas redondeadas */
+}
